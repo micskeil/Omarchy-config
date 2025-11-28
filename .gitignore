@@ -1,0 +1,46 @@
+# Sensitive data
+Bitwarden/
+Signal/
+qalculate/
+
+# Personal notes and documents
+obsidian/
+Typora/draftsRecover/
+Typora/Cache/
+Typora/Code Cache/
+Typora/GPUCache/
+Typora/DawnGraphiteCache/
+Typora/DawnWebGPUCache/
+Typora/Local Storage/
+Typora/Session Storage/
+Typora/Shared Dictionary/
+Typora/Cookies*
+Typora/Crashpad/
+Typora/DIPS
+Typora/Network Persistent State
+Typora/TransportSecurity
+Typora/Trust Tokens*
+Typora/backups/
+Typora/*.data
+Typora/*.log
+Typora/un8Yglmxan
+
+# Browser data and caches
+chromium/
+mozilla/
+
+# Binary/system-specific configs
+dconf/
+pulse/
+ibus/
+fcitx/
+
+# Application-specific caches and temp files
+gtk-3.0/
+libreoffice/
+nautilus/
+mpv/
+yay/
+
+# Backup files
+*.bak.*
